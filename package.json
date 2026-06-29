@@ -1,0 +1,17 @@
+{
+  "name": "orbital-window",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "fetch:nasa-assets": "node scripts/fetch-nasa-assets.js"
+  },
+  "dependencies": {
+    "vite": "^8.1.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {}
+}
